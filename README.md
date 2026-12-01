@@ -1,22 +1,22 @@
-# Hi, I'm Shrivathsan Anandhakumar 👋
+# Shrivathsan Anandhakumar
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=00FF41&center=true&vCenter=true&width=750&lines=Software+Engineering+Enthusiast;Building+with+C%2B%2B+%26+Modern+Web+Technologies;Exploring+Data+Structures+%26+Algorithms;Turning+Ideas+into+Working+Solutions](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=500\&size=20\&duration=3500\&pause=1000\&color=00FF41\&center=true\&vCenter=true\&width=750\&lines=Software+Engineering+Enthusiast;Building+with+C%2B%2B+%26+Modern+Web+Technologies;Exploring+Data+Structures+%26+Algorithms;Turning+Ideas+into+Working+Solutions)" alt="Typing SVG" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=00FF41&center=true&vCenter=true&width=750&lines=Software+Engineering+Enthusiast;Building+with+C%2B%2B+%26+Modern+Web+Technologies;Exploring+Data+Structures+%26+Algorithms;Turning+Ideas+into+Working+Solutions" alt="Typing SVG">
+</p>
 
-\<p align="center">
-&#x20; \<b>Second-Year Information Technology Undergraduate\</b>\<br>
-&#x20; MIT Campus, Anna University
-\</p>
+<p align="center">
+  <b>Second-Year Information Technology Undergraduate</b><br>
+  MIT Campus, Anna University
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Vathsan-29](https://github.com/Vathsan-29)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/Vathsan-29?style=for-the-badge&logo=github&label=Followers&color=008F11&labelColor=000000](https://img.shields.io/github/followers/Vathsan-29?style=for-the-badge\&logo=github\&label=Followers\&color=008F11\&labelColor=000000)" alt="GitHub Followers">
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/shrivathsan-anandha-kumar-359730379](https://www.linkedin.com/in/shrivathsan-anandha-kumar-359730379)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-008F11?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000](https://img.shields.io/badge/LinkedIn-Connect-008F11?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=000000)" alt="LinkedIn">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/Vathsan-29">
+    <img src="https://img.shields.io/github/followers/Vathsan-29?style=for-the-badge&logo=github&label=Followers&color=008F11&labelColor=000000" alt="GitHub Followers">
+  </a>
+  <a href="https://www.linkedin.com/in/shrivathsan-anandha-kumar-359730379">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-008F11?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" alt="LinkedIn">
+  </a>
+</p>
 
 ---
 
@@ -38,25 +38,25 @@ I enjoy understanding how software works beneath the surface and applying comput
 
 ## `02 // TECHNICAL STACK`
 
-### Programming Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,js](https://skillicons.dev/icons?i=cpp,python,js)" alt="Programming Languages">
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,python,js" alt="Programming Languages">
+</p>
 
-### Web Development
+**Web Development**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb](https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb)" alt="Web Technologies">
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb" alt="Web Technologies">
+</p>
 
-### Developer Tools
+**Developer Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" alt="Developer Tools">
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Developer Tools">
+</p>
 
-### Core Computer Science
+**Core Computer Science**
 
 - Data Structures & Algorithms
 - Object-Oriented Programming
@@ -84,31 +84,38 @@ I enjoy understanding how software works beneath the surface and applying comput
 
 An object-oriented desktop application designed to support student productivity through structured functionality and algorithmic problem-solving.
 
-**Technologies:** `C++` `OOP` `Algorithms`
+**Tech Stack:** `C++` `OOP` `Algorithms`
 
-[View Repository](https://github.com/Vathsan-29)
+[Explore Repository](https://github.com/Vathsan-29)
 
 ### Web Application Portfolio
 
 A responsive web development project demonstrating modern interface design, frontend development concepts, and interactive user experiences.
 
-**Technologies:** `JavaScript` `React` `CSS3`
+**Tech Stack:** `JavaScript` `React` `CSS3`
 
-[View Repository](https://github.com/Vathsan-29)
+[Explore Repository](https://github.com/Vathsan-29)
 
 ---
 
 ## `05 // GITHUB STATISTICS`
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Vathsan-29&show_icons=true&theme=transparent&hide_border=true&title_color=00FF41&icon_color=008F11&text_color=C8FFC8&bg_color=000000](https://github-readme-stats.vercel.app/api?username=Vathsan-29\&show_icons=true\&theme=transparent\&hide_border=true\&title_color=00FF41\&icon_color=008F11\&text_color=C8FFC8\&bg_color=000000)" height="165" alt="GitHub Statistics">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vathsan-29&layout=compact&theme=transparent&hide_border=true&title_color=00FF41&text_color=C8FFC8&bg_color=000000](https://github-readme-stats.vercel.app/api/top-langs/?username=Vathsan-29\&layout=compact\&theme=transparent\&hide_border=true\&title_color=00FF41\&text_color=C8FFC8\&bg_color=000000)" height="165" alt="Top Languages"> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Vathsan-29&show_icons=true&theme=transparent&hide_border=true&title_color=00FF41&icon_color=008F11&text_color=C8FFC8&bg_color=000000" height="165" alt="GitHub Statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vathsan-29&layout=compact&theme=transparent&hide_border=true&title_color=00FF41&text_color=C8FFC8&bg_color=000000" height="165" alt="Most Used Languages">
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Vathsan-29&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=008F11&currStreakLabel=00FF41&sideLabels=C8FFC8&dates=8FBC8F](https://github-readme-streak-stats.herokuapp.com/?user=Vathsan-29\&theme=dark\&hide_border=true\&background=000000\&ring=00FF41\&fire=008F11\&currStreakLabel=00FF41\&sideLabels=C8FFC8\&dates=8FBC8F)" alt="GitHub Contribution Streak"> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Vathsan-29&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=008F11&currStreakLabel=00FF41&sideLabels=C8FFC8&dates=8FBC8F" alt="GitHub Contribution Streak">
+</p>
 
 ---
 
 ## `06 // DEVELOPER PHILOSOPHY`
 
-\<p align="center">   \<i>"Understand the fundamentals. Think beyond the obvious. Build with purpose."\</i> \</p>
+<p align="center">
+  <i>"Understand the fundamentals. Think beyond the obvious. Build with purpose."</i>
+</p>
 
 I believe great software begins with clear thinking, strong fundamentals, and continuous improvement.
 
@@ -116,8 +123,22 @@ I believe great software begins with clear thinking, strong fundamentals, and co
 
 ## `07 // CONNECT`
 
-\<p align="center">   \<a href="[https://github.com/Vathsan-29](https://github.com/Vathsan-29)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-008F11?style=for-the-badge&logo=github&logoColor=white&labelColor=000000](https://img.shields.io/badge/GitHub-Profile-008F11?style=for-the-badge\&logo=github\&logoColor=white\&labelColor=000000)" alt="GitHub">   \</a>   \<a href="[https://www.linkedin.com/in/shrivathsan-anandha-kumar-359730379](https://www.linkedin.com/in/shrivathsan-anandha-kumar-359730379)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-008F11?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000](https://img.shields.io/badge/LinkedIn-Connect-008F11?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=000000)" alt="LinkedIn">   \</a>   \<a href="mailto\:shrivathsananand\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-008F11?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000](https://img.shields.io/badge/Email-Contact-008F11?style=for-the-badge\&logo=gmail\&logoColor=white\&labelColor=000000)" alt="Email">   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/Vathsan-29">
+    <img src="https://img.shields.io/badge/GitHub-Profile-008F11?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/shrivathsan-anandha-kumar-359730379">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-008F11?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" alt="LinkedIn">
+  </a>
+  <a href="mailto:shrivathsananand@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-008F11?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" alt="Email">
+  </a>
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Vathsan-29&color=008F11&style=flat-square&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=Vathsan-29\&color=008F11\&style=flat-square\&label=PROFILE+VIEWS)" alt="Profile Views"> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Vathsan-29&color=008F11&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views">
+</p>
 
-\<p align="center">   \<sub>Designed with curiosity, logic, and a little green.\</sub> \</p>
+<p align="center">
+  <sub>Designed with curiosity, logic, and a little green. 🟢</sub>
+</p>
