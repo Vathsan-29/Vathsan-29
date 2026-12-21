@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0F1E,100:00F7FF&height=190&section=header&text=Shrivathsan%20Anandhakumar&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Information%20Technology%20%C2%B7%20MIT%20Campus%2C%20Anna%20University&descSize=16&descAlignY=60" alt="Header banner" width="100%" />
